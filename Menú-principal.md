@@ -1,4 +1,4 @@
-**¡¡Bienvenido a la wiki de Juego2!!**
+# **¡¡Bienvenido a la wiki de Juego2!!**
 
 Puedes obtener información acerca de:
 
